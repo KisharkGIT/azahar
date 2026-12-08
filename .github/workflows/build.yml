@@ -1,11 +1,8 @@
 name: citra-build
 
 on:
-  push:
-    branches: [ "*" ]
-    tags: [ "*" ]
-  pull_request:
-    branches: [ master ]
+  # Azahar 3D+ fork: run manually only; azahar-3d-plus.yml builds the mod.
+  workflow_dispatch:
 
 permissions:
   id-token: write

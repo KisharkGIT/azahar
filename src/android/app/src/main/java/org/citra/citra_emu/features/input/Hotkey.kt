@@ -14,5 +14,8 @@ enum class Hotkey(val button: Int) {
     TURBO_TOGGLE(10007),
     ENABLE(10008),
     TURBO_HOLD(10009),
-    COMBO_BUTTON(10010)
+    COMBO_BUTTON(10010),
+    TOGGLE_3D(10011),
+    DEPTH_3D_UP(10012),
+    DEPTH_3D_DOWN(10013)
 }

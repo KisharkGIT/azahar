@@ -1,10 +1,8 @@
 name: citra-format
 
 on:
-  push:
-    branches: [ "*" ]
-  pull_request:
-    branches: [ master ]
+  # Azahar 3D+ fork: run manually only; azahar-3d-plus.yml builds the mod.
+  workflow_dispatch:
 
 jobs:
   clang-format:

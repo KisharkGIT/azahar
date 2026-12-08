@@ -15,6 +15,7 @@ import org.citra.citra_emu.display.ScreenAdjustmentUtil
 import org.citra.citra_emu.utils.ComboHelper
 import org.citra.citra_emu.utils.EmulationLifecycleUtil
 import org.citra.citra_emu.utils.Log
+import org.citra.citra_emu.utils.Stereo3DHelper
 import org.citra.citra_emu.utils.TurboHelper
 
 class GamepadEventHandler(
@@ -159,6 +160,12 @@ class GamepadEventHandler(
             Hotkey.PAUSE_OR_RESUME.button -> EmulationLifecycleUtil.pauseOrResume()
 
             Hotkey.TURBO_TOGGLE.button -> TurboHelper.toggleTurbo(true)
+
+            Hotkey.TOGGLE_3D.button -> Stereo3DHelper.toggle()
+
+            Hotkey.DEPTH_3D_UP.button -> Stereo3DHelper.increase()
+
+            Hotkey.DEPTH_3D_DOWN.button -> Stereo3DHelper.decrease()
 
             Hotkey.TURBO_HOLD.button -> TurboHelper.setTurboEnabled(true, false)
 

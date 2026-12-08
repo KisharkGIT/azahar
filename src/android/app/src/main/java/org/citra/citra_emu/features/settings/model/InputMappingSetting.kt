@@ -191,6 +191,21 @@ enum class InputMappingSetting(
         key = SettingKeys.hotkey_combo_button(),
         CitraSettings.SECTION_CONTROLS,
         outKey = Hotkey.COMBO_BUTTON.button
+    ),
+    HOTKEY_TOGGLE_3D(
+        "hotkey_toggle_3d",
+        CitraSettings.SECTION_CONTROLS,
+        outKey = Hotkey.TOGGLE_3D.button
+    ),
+    HOTKEY_3D_DEPTH_UP(
+        "hotkey_3d_depth_up",
+        CitraSettings.SECTION_CONTROLS,
+        outKey = Hotkey.DEPTH_3D_UP.button
+    ),
+    HOTKEY_3D_DEPTH_DOWN(
+        "hotkey_3d_depth_down",
+        CitraSettings.SECTION_CONTROLS,
+        outKey = Hotkey.DEPTH_3D_DOWN.button
     );
 
     /** Parse a configuration string into an input binding */

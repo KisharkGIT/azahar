@@ -2,7 +2,7 @@
 <resources>
 
     <!-- General application strings -->
-    <string name="app_name" translatable="false">Azahar</string>
+    <string name="app_name" translatable="false">Azahar 3D+</string>
     <string name="app_disclaimer">This software will run applications for the Nintendo 3DS handheld game console. No game titles are included.\n\nBefore you can begin with emulating, please select a folder to store Azahar\'s user data in.\n\nWhat\'s this:\n<a href='https://github.com/azahar-emu/azahar/wiki/Android-User-Data-and-Storage'>Wiki - Citra Android user data and storage</a></string>
     <string name="app_notification_channel_name" translatable="false">Azahar</string>
     <string name="app_notification_channel_id" translatable="false">Azahar</string>
@@ -187,6 +187,11 @@
     <string name="turbo_hold_hotkey">Turbo (Hold)</string>
     <string name="turbo_enabled_toast">Turbo Speed Enabled</string>
     <string name="turbo_disabled_toast">Turbo Speed Disabled</string>
+    <string name="hotkey_toggle_3d">Toggle 3D</string>
+    <string name="hotkey_3d_depth_up">Increase 3D Depth</string>
+    <string name="hotkey_3d_depth_down">Decrease 3D Depth</string>
+    <string name="stereo_3d_depth_toast">3D depth: %1$d%%</string>
+    <string name="stereo_3d_off_toast">3D off</string>
     <string name="combo_button_settings">Configure Combo Button</string>
     <string name="combo_button_settings_description">Select which buttons are triggered by the Combo Button.</string>
 
