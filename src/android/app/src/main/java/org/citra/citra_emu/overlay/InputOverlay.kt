@@ -33,6 +33,7 @@ import org.citra.citra_emu.R
 import org.citra.citra_emu.features.input.Hotkey
 import org.citra.citra_emu.features.settings.model.BooleanSetting
 import org.citra.citra_emu.features.settings.model.CitraSettings
+import org.citra.citra_emu.features.settings.utils.SettingsFile
 import org.citra.citra_emu.utils.ComboHelper
 import org.citra.citra_emu.utils.EmulationMenuSettings
 import org.citra.citra_emu.utils.TurboHelper
@@ -105,6 +106,9 @@ class InputOverlay(context: Context?, attrs: AttributeSet?) :
             isEnabled,
             displayRotation
         )
+        // Azahar 3D+: keep config.ini in sync, like the Swap Screens hotkey does.
+        CitraSettings.activeSettings.setByCurrentState(BooleanSetting.SWAP_SCREEN, isEnabled)
+        SettingsFile.saveSetting(BooleanSetting.SWAP_SCREEN, CitraSettings.activeSettings)
     }
 
     fun hapticFeedback(type: Int) {

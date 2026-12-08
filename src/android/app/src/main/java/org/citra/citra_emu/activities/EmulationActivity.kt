@@ -155,6 +155,11 @@ class EmulationActivity : AppCompatActivity() {
             @Suppress("DEPRECATION")
             windowManager.defaultDisplay.rotation
         }
+        // Azahar 3D+: start with Swap Screens from config.ini rather than the in-app copy, so
+        // tools that edit config.ini (like Azahar 3D Toggle) are respected. The hotkey and
+        // quick-menu swaps save to config.ini as well, so nothing is lost.
+        EmulationMenuSettings.swapScreens =
+            CitraSettings.activeSettings.get(BooleanSetting.SWAP_SCREEN)
         NativeLibrary.swapScreens(
             EmulationMenuSettings.swapScreens,
             displayRotation

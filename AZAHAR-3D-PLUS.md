@@ -21,6 +21,13 @@ small additions to `Hotkey.kt`, `InputMappingSetting.kt`, `GamepadHelper.kt`,
 `GamepadEventHandler.kt` and `strings.xml`. Desktop Azahar already has equivalent
 "Increase/Decrease 3D Factor" hotkeys; this brings them to Android.
 
+## Swap Screens fix
+
+Official Azahar starts each game with its own saved copy of Swap Screens and ignores the value in
+`config.ini`. Azahar 3D+ starts from `config.ini` instead, so Azahar 3D Toggle's 3D/2D switch sets
+the screens correctly. The touch-overlay swap button now saves to `config.ini` too, like the
+hotkey and quick menu already do.
+
 ## Installing next to official Azahar
 
 The app is called **Azahar 3D+** and uses its own app ID (`org.azahar_emu.azahar.plus3d`), so it
